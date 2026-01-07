@@ -36,9 +36,9 @@
 
 ### ***Screenshots***
 #### ERD
-![ERD](./public/images/ERD.png)
+![ERD](./Public/images/ERD.png)
 #### CHD
-![Component Hierarchy Diagram](./public/images/compDiagram.png)
+![Component Hierarchy Diagram](./Public/images/compDiagram.png)
 
 ***
 
